@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Order Form</title>
+</head>
+<body>
+    <header align="center">
+        <h1>📚 Online Book Store</h1>
+        <hr>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="books.html">Books</a> |
+            <a href="order.html">Order</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+        <hr>
+    </header>
+    <h2 align="center">Book Order Form</h2>
+    <form>
+        <fieldset>
+            <legend><b>Customer Information</b></legend>
+            <label>Full Name:</label><br>
+            <input type="text" placeholder="Enter your name" required>
+            <br><br>
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email" required>
+            <br><br>
+            <label>Mobile Number:</label><br>
+            <input type="tel" placeholder="Enter mobile number">
+            <br><br>
+            <label>Address:</label><br>
+            <textarea rows="4" cols="40"></textarea>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Book Details</b></legend>
+            <label>Select Book:</label>
+            <br>
+            <select>
+                <option>Java Programming</option>
+                <option>Python Basics</option>
+                <option>Competitive Success</option>
+                <option>World History</option>
+                <option>HTML Complete Guide</option>
+                <option>Moral Stories</option>
+                <option>Computer Science</option>
+                <option>Data Structures</option>
+                <option>Database Systems</option>
+                <option>Operating Systems</option>
+                <option>Computer Networks</option>
+                <option>Artificial Intelligence</option>
+                <option>Machine Learning</option>
+                <option>Clean Code</option>
+            </select>
+            <br><br>
+            <label>Quantity:</label>
+            <br>
+            <input type="number" min="1" max="10">
+            <br><br>
+            <label>Book Format:</label>
+            <br>
+            <input type="radio" name="format"> Paperback
+            <br>
+            <input type="radio" name="format"> Hardcover
+            <br>
+            <input type="radio" name="format"> eBook
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Payment Method</b></legend>
+            <input type="radio" name="payment"> Cash on Delivery <br>
+            <input type="radio" name="payment"> Credit Card <br>
+            <input type="radio" name="payment"> Debit Card <br>
+            <input type="radio" name="payment"> UPI
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Additional Services</b></legend>
+            <input type="checkbox"> Gift Wrap
+            <br>
+            <input type="checkbox"> Express Delivery
+            <br>
+            <input type="checkbox"> Receive Promotional Emails
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Delivery Date</b></legend>
+            <label>Select Delivery Date:</label>
+            <br>
+            <input type="date">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Suggestions</b></legend>
+            <textarea rows="5" cols="50"
+            placeholder="Write your suggestions here..."></textarea>
+        </fieldset>
+        <br>
+        <center>
+            <input type="submit" value="Place Order">
+            <input type="reset" value="Clear Form">
+        </center>
+    </form>
+    <hr>
+    <footer align="center">
+        <p>
+            Thank you for choosing our Harshitha Book Store.
+        </p>
+        <p>
+            © 2026 Harshitha Book Store
+        </p>
+    </footer>
+</body>
+</html>
